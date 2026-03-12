@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+venv/
+venv312/
+.venv/
+
+# Data (large files)
+data/*.csv
+data/*.tsv
+
+# Misc
+.DS_Store
+*.log
+.env
